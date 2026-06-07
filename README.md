@@ -99,17 +99,3 @@ python manage.py runserver
 <img width="1064" height="687" alt="изображение" src="https://github.com/user-attachments/assets/71661461-5df4-42a7-8b8c-d964fd3058ae" />
 
 <img width="1421" height="267" alt="изображение" src="https://github.com/user-attachments/assets/5da036b1-cc8a-434f-a5da-7a65437d9081" />
-
-## Приобретенные компетенции
-
-- Разработка веб-приложений на Django.
-    
-- Подключение и настройка внешних СУБД (PostgreSQL).
-    
-- Работа с формами Django и валидация данных.
-    
-- Реализация системы аутентификации и управление сессиями.
-    
-- Работа с медиафайлами (изображениями).
-    
-- Проектирование шаблонов с использованием Bootstrap.
